@@ -1,0 +1,78 @@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Running breadth-first search Model-Checking with fp 52 and seed 6841431288642814027 with 2 workers on 9 cores with 2215MB heap and 64MB offheap memory [pid: 300] (Linux 6.18.64 amd64, Debian 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /REDACTED_WORKSPACE/pvcc_research/formal/PVCC.tla
+Parsing file /tmp/tlc-5063122539843016280/Naturals.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-5063122539843016280/FiniteSets.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-5063122539843016280/TLC.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-5063122539843016280/_TLCTrace.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-5063122539843016280/Sequences.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-5063122539843016280/TLCExt.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-5063122539843016280/Integers.tla (jar:file:/tmp/pvcc-tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module PVCC
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module PVCC
+Starting... (2026-12-23 02:41:58)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-23 02:41:58.
+Error: Invariant AtMostOnce is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ online = TRUE
+/\ effects = <<0, 0>>
+/\ bad = FALSE
+/\ held = <<{}, {}>>
+/\ phase = <<"APP", "APP">>
+/\ ver = <<0, 0, 0>>
+
+State 2: <Acquire(1) line 37, col 5 to line 43, col 49 of module PVCC>
+/\ online = TRUE
+/\ effects = <<0, 0>>
+/\ bad = FALSE
+/\ held = <<{1}, {}>>
+/\ phase = <<"APP", "APP">>
+/\ ver = <<0, 0, 0>>
+
+State 3: <Acquire(1) line 37, col 5 to line 43, col 49 of module PVCC>
+/\ online = TRUE
+/\ effects = <<0, 0>>
+/\ bad = FALSE
+/\ held = <<{1, 3}, {}>>
+/\ phase = <<"APP", "APP">>
+/\ ver = <<0, 0, 0>>
+
+State 4: <Seal(1) line 45, col 5 to line 47, col 48 of module PVCC>
+/\ online = TRUE
+/\ effects = <<0, 0>>
+/\ bad = FALSE
+/\ held = <<{1, 3}, {}>>
+/\ phase = <<"SEALED", "APP">>
+/\ ver = <<0, 0, 0>>
+
+State 5: <CommitTarget(1) line 53, col 5 to line 58, col 32 of module PVCC>
+/\ online = TRUE
+/\ effects = <<1, 0>>
+/\ bad = FALSE
+/\ held = <<{1, 3}, {}>>
+/\ phase = <<"COMMIT", "APP">>
+/\ ver = <<0, 0, 1>>
+
+State 6: <Duplicate(1) line 76, col 5 to line 78, col 46 of module PVCC>
+/\ online = TRUE
+/\ effects = <<2, 0>>
+/\ bad = FALSE
+/\ held = <<{1, 3}, {}>>
+/\ phase = <<"COMMIT", "APP">>
+/\ ver = <<0, 0, 1>>
+
+1681 states generated, 671 distinct states found, 266 states left on queue.
+The depth of the complete state graph search is 7.
+Finished in 00s at (2026-12-23 02:41:59)
+Trace exploration spec path: ./PVCC_TTrace_1797982918.tla

@@ -1,0 +1,2236 @@
+{
+  "results": [
+    {
+      "scenario": "disjoint",
+      "mode": "pvcc",
+      "states": 1568,
+      "transitions": 4312,
+      "fully_released_states": 72,
+      "violations": [],
+      "witnesses": {}
+    },
+    {
+      "scenario": "disjoint",
+      "mode": "event_only",
+      "states": 2706,
+      "transitions": 7866,
+      "fully_released_states": 94,
+      "violations": [
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unvalidated event apply",
+            "state": {
+              "ver": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "mode": "early_release",
+      "states": 2576,
+      "transitions": 7536,
+      "fully_released_states": 94,
+      "violations": [
+        "SealedReservation",
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "SealedReservation": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ],
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                1,
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "disjoint",
+      "mode": "no_dedup",
+      "states": 2178,
+      "transitions": 6138,
+      "fully_released_states": 162,
+      "violations": [
+        "AtMostOnce"
+      ],
+      "witnesses": {
+        "AtMostOnce": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:duplicate target effect",
+            "state": {
+              "ver": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                2,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "shared_read",
+      "mode": "pvcc",
+      "states": 528,
+      "transitions": 1216,
+      "fully_released_states": 24,
+      "violations": [],
+      "witnesses": {}
+    },
+    {
+      "scenario": "shared_read",
+      "mode": "event_only",
+      "states": 882,
+      "transitions": 2194,
+      "fully_released_states": 30,
+      "violations": [
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unvalidated event apply",
+            "state": {
+              "ver": [
+                1,
+                1,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "shared_read",
+      "mode": "early_release",
+      "states": 848,
+      "transitions": 2064,
+      "fully_released_states": 30,
+      "violations": [
+        "SealedReservation",
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "SealedReservation": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ],
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                1,
+                1,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "shared_read",
+      "mode": "no_dedup",
+      "states": 738,
+      "transitions": 1738,
+      "fully_released_states": 54,
+      "violations": [
+        "AtMostOnce"
+      ],
+      "witnesses": {
+        "AtMostOnce": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                0,
+                1,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:duplicate target effect",
+            "state": {
+              "ver": [
+                0,
+                1,
+                0
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                2,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "cross_write",
+      "mode": "pvcc",
+      "states": 726,
+      "transitions": 1854,
+      "fully_released_states": 30,
+      "violations": [],
+      "witnesses": {}
+    },
+    {
+      "scenario": "cross_write",
+      "mode": "event_only",
+      "states": 1120,
+      "transitions": 3066,
+      "fully_released_states": 44,
+      "violations": [
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unvalidated event apply",
+            "state": {
+              "ver": [
+                1,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "cross_write",
+      "mode": "early_release",
+      "states": 1208,
+      "transitions": 3304,
+      "fully_released_states": 36,
+      "violations": [
+        "SealedReservation",
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "SealedReservation": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ],
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                1,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "cross_write",
+      "mode": "no_dedup",
+      "states": 834,
+      "transitions": 2122,
+      "fully_released_states": 42,
+      "violations": [
+        "AtMostOnce"
+      ],
+      "witnesses": {
+        "AtMostOnce": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key1",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:duplicate target effect",
+            "state": {
+              "ver": [
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                3,
+                0
+              ],
+              "effects": [
+                2,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "same_target",
+      "mode": "pvcc",
+      "states": 1302,
+      "transitions": 3594,
+      "fully_released_states": 54,
+      "violations": [],
+      "witnesses": {}
+    },
+    {
+      "scenario": "same_target",
+      "mode": "event_only",
+      "states": 2392,
+      "transitions": 6992,
+      "fully_released_states": 84,
+      "violations": [
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unvalidated event apply",
+            "state": {
+              "ver": [
+                1,
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "same_target",
+      "mode": "early_release",
+      "states": 2200,
+      "transitions": 6496,
+      "fully_released_states": 66,
+      "violations": [
+        "SealedReservation",
+        "EffectTimeAuthorization"
+      ],
+      "witnesses": {
+        "SealedReservation": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key2",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ],
+        "EffectTimeAuthorization": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key2",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:unsafe early release",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "external key0:0->1",
+            "state": {
+              "ver": [
+                1,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                1,
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "same_target",
+      "mode": "no_dedup",
+      "states": 1674,
+      "transitions": 4722,
+      "fully_released_states": 90,
+      "violations": [
+        "AtMostOnce"
+      ],
+      "witnesses": {
+        "AtMostOnce": [
+          {
+            "action": "init",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                0,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key0",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                1,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:reserve key2",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                0,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:seal",
+            "state": {
+              "ver": [
+                0,
+                0,
+                0
+              ],
+              "phase": [
+                1,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                0,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:target commit",
+            "state": {
+              "ver": [
+                0,
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                1,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          },
+          {
+            "action": "p0:duplicate target effect",
+            "state": {
+              "ver": [
+                0,
+                0,
+                1
+              ],
+              "phase": [
+                2,
+                0
+              ],
+              "held": [
+                5,
+                0
+              ],
+              "effects": [
+                2,
+                0
+              ],
+              "online": true,
+              "bad": false
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

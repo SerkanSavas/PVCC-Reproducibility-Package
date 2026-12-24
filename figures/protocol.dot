@@ -1,0 +1,21 @@
+digraph P {
+ graph [bgcolor="white",rankdir=TB,pad=.15,nodesep=.32,ranksep=.38];
+ node [shape=box,style="rounded,filled",fillcolor="#E7F0F5",color="#314D62",fontname="Arial",fontsize=12,margin=".14,.08"];
+ edge [color="#34576D",fontname="Arial",fontsize=10,arrowsize=.7];
+ A [label="Approved proposal\nimmutable intent and snapshot"];
+ B [label="Acquire R/W reservations\nin canonical key order"];
+ C [label="Validate live dependencies\nreuse unchanged verdicts; target CAS"];
+ D [label="Valid?",shape=diamond,fillcolor="#FFF3D9"];
+ E [label="Seal decision certificate"];
+ F [label="Target transaction: effect +\nCOMMITTED outcome atomically",fillcolor="#DCEEE1"];
+ X [label="Target ABORTED tombstone\n(no effect)",fillcolor="#F9E5E0"];
+ G [label="Read committed terminal receipt"];
+ H [label="Fence attempt and release\non every participant"];
+ R [label="Crash/restart\nread durable records",fillcolor="#FFF3D9"];
+ A->B->C->D;
+ D->E [label="yes"]; E->F; D->X [label="no / cancel"];
+ E->X [label="abort wins race"];
+ F->G; X->G; G->H;
+ R->G [label="if outcome exists",style=dashed]; R->B [label="otherwise retry",style=dashed];
+ {rank=same; E; X;} {rank=same; R; G;}
+}

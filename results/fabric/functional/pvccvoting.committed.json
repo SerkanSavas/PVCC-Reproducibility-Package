@@ -1,0 +1,13 @@
+{
+	"sequence": 1,
+	"version": "1.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "Cj8SEBIOCAMSAggAEgIIARICCAIaDRILCgdPcmcxTVNQEAMaDRILCgdPcmcyTVNQEAMaDRILCgdPcmczTVNQEAM=",
+	"collections": {},
+	"approvals": {
+		"Org1MSP": true,
+		"Org2MSP": true,
+		"Org3MSP": true
+	}
+}

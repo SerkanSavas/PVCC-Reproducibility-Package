@@ -1,0 +1,22 @@
+=== REAL FABRIC FUNCTIONAL TESTS 23 Ara 2026 Çar UTC 08:44:58 ===
+
+added 39 packages in 1s
+v24.24.0
+11.21.3
+
+> pvcc-macbook-lab-client@1.0.0 functional
+> node functional.js
+
+PASS stable_commit_and_idempotent_replay 18408 ms
+PASS revocation_after_approval_aborts 14754 ms
+PASS benign_version_drift_revalidated 14704 ms
+PASS incomplete_seal_and_early_release_rejected 14775 ms
+PASS partial_reservation_abort_and_late_delivery_fenced 10521 ms
+PASS forged_approval_and_outcome_receipts_rejected 13669 ms
+PASS shared_reads_block_update_until_both_closed 28321 ms
+PASS same_target_conflicting_snapshot_rejected 23083 ms
+PASS cross_write_conflict_between_policy_targets 18821 ms
+PASS recover_after_partial_reserve_with_new_client 14729 ms
+PASS recover_after_target_commit_before_release 13687 ms
+FUNCTIONAL_TESTS_OK 11 /11 /REDACTED_HOME/research/pvcc/pvcc_fabric_starter/runtime/functional_rmxzw07c39c643b.json
+FUNCTIONAL_STAGE_OK

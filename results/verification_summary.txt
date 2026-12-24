@@ -1,0 +1,4 @@
+PASS: 720 runs, 24 paired scenario/method groups, 26,860 proposals per method.
+PASS: zero modeled unsafe/duplicate effects in all safe-method runs; PVCC outcome totals match.
+PASS: 4 safe TLC scenarios and independent checker agree on 4,124 distinct states.
+PASS: 4 conditional recovery configurations and 12 expected negative TLC outcomes; 11 reference tests.

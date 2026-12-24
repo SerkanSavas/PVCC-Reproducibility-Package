@@ -1,0 +1,1 @@
+Arch=aarch64 CPUs=10 MemBytes=8319430656

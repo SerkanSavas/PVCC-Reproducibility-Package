@@ -1,0 +1,12 @@
+{
+	"sequence": 1,
+	"version": "1.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "CiwSDBIKCAISAggAEgIIARoNEgsKB09yZzJNU1AQAxoNEgsKB09yZzNNU1AQAw==",
+	"collections": {},
+	"approvals": {
+		"Org2MSP": true,
+		"Org3MSP": true
+	}
+}

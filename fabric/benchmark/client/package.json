@@ -1,0 +1,10 @@
+{
+  "name": "pvcc-fabric-benchmark-client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"pilot": "node main.js pilot", "full": "node main.js full"},
+  "dependencies": {
+    "@hyperledger/fabric-gateway": "1.12.1",
+    "@grpc/grpc-js": "1.14.7"
+  }
+}

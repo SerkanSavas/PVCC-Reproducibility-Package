@@ -1,0 +1,10 @@
+{
+  "name": "pvcc-macbook-lab-client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"functional": "node functional.js"},
+  "dependencies": {
+    "@hyperledger/fabric-gateway": "1.12.1",
+    "@grpc/grpc-js": "1.14.7"
+  }
+}

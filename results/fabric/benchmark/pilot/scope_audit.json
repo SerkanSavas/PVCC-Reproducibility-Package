@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "mode": "global_full",
+      "ns": "scopemxzwr1pvf6a7e6",
+      "status": "PASS",
+      "relatedUpdateWhileHeld": "BUSY",
+      "unrelatedUpdateWhileHeld": "BUSY",
+      "relatedUpdateAfterRelease": "UPDATED",
+      "checks": 24,
+      "reevals": 2,
+      "sealTx": "63f96388f3af3012b45c4d1442133344c3cb247d4c74ca5484b61882cc567c13",
+      "outcomeTx": "21d6f1ef96de48bd66f65dec7c153019e25fb831c8596d82389be3b3c54c29db"
+    },
+    {
+      "mode": "global_selective",
+      "ns": "scopemxzwref7502a48",
+      "status": "PASS",
+      "relatedUpdateWhileHeld": "BUSY",
+      "unrelatedUpdateWhileHeld": "BUSY",
+      "relatedUpdateAfterRelease": "UPDATED",
+      "checks": 2,
+      "reevals": 0,
+      "sealTx": "2bc62c18024ccee7a220c8910b0fb006adbf7cba8a7c548212f9d47e76315b4e",
+      "outcomeTx": "a919537494d169f91169397b7622942cf3d34bc78bced369653a2b5f4194bc08"
+    },
+    {
+      "mode": "scoped_full",
+      "ns": "scopemxzwrqm9651bcc",
+      "status": "PASS",
+      "relatedUpdateWhileHeld": "BUSY",
+      "unrelatedUpdateWhileHeld": "UPDATED",
+      "relatedUpdateAfterRelease": "UPDATED",
+      "checks": 24,
+      "reevals": 2,
+      "sealTx": "90136d72df973f1eb90efaaaf5028d0d8d2a3509827d6e5a36f012eea94a2009",
+      "outcomeTx": "bb70b8e32331312450a29bb389ace1eaa056c55dee61c67d04f217a45346dd39"
+    },
+    {
+      "mode": "pvcc",
+      "ns": "scopemxzws2qe974d72",
+      "status": "PASS",
+      "relatedUpdateWhileHeld": "BUSY",
+      "unrelatedUpdateWhileHeld": "UPDATED",
+      "relatedUpdateAfterRelease": "UPDATED",
+      "checks": 2,
+      "reevals": 0,
+      "sealTx": "434ae49ea663904f597fe2ae3607fe0b21e1fbfdeb4d7945d364a601427b5662",
+      "outcomeTx": "b955919f5f17d48580b9806a1a27c66196f5aa33c8de193ff2fa09d89c5d5a42"
+    }
+  ]
+}

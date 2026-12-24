@@ -1,0 +1,7 @@
+Performed in preparation environment using official Fabric Linux/amd64 configtxgen and configtxlator v2.5.17 (commit 432ca1e), synthetic MSPs via cryptogen. All three generated genesis blocks decoded successfully. Actual Application.groups keys:
+pvccmembership: Org1MSP Org3MSP
+pvccconstitution: Org2MSP Org3MSP
+pvccvoting: Org1MSP Org2MSP Org3MSP
+CLI chaincode packaging/calculatepackageid also succeeded on chaincode source. The local source tests passed 11/11 in a mocked atomic transaction transport. No live peer/orderer deployment or on-network test was conducted in preparation environment.
+
+Client and chaincode lock files resolved and imported successfully in Node v24.24.0. Shell and JavaScript syntax validated.

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "mode": "pilot",
+  "entries": [
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "pvcc"
+    }
+  ],
+  "traceHashes": [
+    "7293cc9fdcf1b934fa9a3dfb1b4ddcb74749bbe1ce2ca174117c932e763c58c4",
+    "7293cc9fdcf1b934fa9a3dfb1b4ddcb74749bbe1ce2ca174117c932e763c58c4",
+    "7293cc9fdcf1b934fa9a3dfb1b4ddcb74749bbe1ce2ca174117c932e763c58c4",
+    "7293cc9fdcf1b934fa9a3dfb1b4ddcb74749bbe1ce2ca174117c932e763c58c4"
+  ],
+  "workers": 4,
+  "updateWorkers": 1
+}

@@ -1,0 +1,263 @@
+{
+  "allAssets": 36,
+  "versionOK": true,
+  "locksCleared": true,
+  "inventory": {
+    "C": {
+      "p0": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p1": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p2": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p3": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p4": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p5": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p6": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 2,
+        "value": true,
+        "writer": null
+      },
+      "p7": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "p8": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p9": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "p10": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "p11": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "t0": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 1,
+        "value": 11,
+        "writer": null
+      },
+      "t1": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 1,
+        "value": 4,
+        "writer": null
+      },
+      "t2": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 0,
+        "value": 0,
+        "writer": null
+      },
+      "t3": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 0,
+        "value": 0,
+        "writer": null
+      },
+      "t4": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 3,
+        "value": 16,
+        "writer": null
+      },
+      "t5": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 0,
+        "value": 0,
+        "writer": null
+      }
+    },
+    "M": {
+      "p0": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "p1": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": false,
+        "writer": null
+      },
+      "p2": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p3": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 2,
+        "value": true,
+        "writer": null
+      },
+      "p4": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p5": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p6": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p7": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 2,
+        "value": true,
+        "writer": null
+      },
+      "p8": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 2,
+        "value": true,
+        "writer": null
+      },
+      "p9": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": false,
+        "writer": null
+      },
+      "p10": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 0,
+        "value": true,
+        "writer": null
+      },
+      "p11": {
+        "kind": "POLICY",
+        "readers": [],
+        "v": 1,
+        "value": true,
+        "writer": null
+      },
+      "t0": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 1,
+        "value": 7,
+        "writer": null
+      },
+      "t1": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 0,
+        "value": 0,
+        "writer": null
+      },
+      "t2": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 1,
+        "value": 9,
+        "writer": null
+      },
+      "t3": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 2,
+        "value": 15,
+        "writer": null
+      },
+      "t4": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 1,
+        "value": 1,
+        "writer": null
+      },
+      "t5": {
+        "kind": "TARGET",
+        "readers": [],
+        "v": 2,
+        "value": 13,
+        "writer": null
+      }
+    }
+  }
+}

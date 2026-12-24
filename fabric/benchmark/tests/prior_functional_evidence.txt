@@ -1,0 +1,5 @@
+Verified user-provided PVCC_Fabric_Functional_Results.zip (real MacBook run)
+Functional status PASS, started 2026-12-23T08:45:00.580Z; finished 2026-12-23T08:48:09.380Z.
+11/11 test records pass. 179 unique VALID transaction identifiers, code 0; 6 expected endorsement rejections (not committed transactions): incomplete reservations, missing receipt, wrong receipt type/issuer, closed attempt, invalid attestation signature twice. Actual membership verified for all three channels and all three lifecycle definitions committed.
+Package-source SHA-256 76cc86b6c7e3e5d12ba04f6db2e55d34b150d918166c8c1830116b7fd6119d71 matches prepared starter source. Physical network reported aarch64, 10 CPUs in Docker, limit 8319430656 bytes; 35 GiB host storage available at collection.
+These measurements are functional correctness evidence, NOT a throughput benchmark.

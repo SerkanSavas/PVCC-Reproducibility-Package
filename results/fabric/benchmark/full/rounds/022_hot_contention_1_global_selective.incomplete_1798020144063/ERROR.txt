@@ -1,0 +1,8 @@
+EndorseError: 10 ABORTED: failed to collect enough transaction endorsements, see attached details for more info
+    at /REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@hyperledger/fabric-gateway/dist/client.js:37:253
+    at Object.callback (/REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@hyperledger/fabric-gateway/dist/client.js:102:20)
+    at Object.onReceiveStatus (/REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@grpc/grpc-js/build/src/client.js:193:36)
+    at Object.onReceiveStatus (/REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@grpc/grpc-js/build/src/client-interceptors.js:367:141)
+    at Object.onReceiveStatus (/REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@grpc/grpc-js/build/src/client-interceptors.js:327:181)
+    at /REDACTED_HOME/research/pvcc/pvcc_fabric_benchmark/client/node_modules/@grpc/grpc-js/build/src/resolving-call.js:155:78
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)

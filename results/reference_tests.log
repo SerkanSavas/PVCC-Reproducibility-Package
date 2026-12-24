@@ -1,0 +1,16 @@
+test_abort_fence (__main__.Tests.test_abort_fence) ... ok
+test_benign_drift (__main__.Tests.test_benign_drift) ... ok
+test_cross_write_conflict (__main__.Tests.test_cross_write_conflict) ... ok
+test_guard_blocks_revocation (__main__.Tests.test_guard_blocks_revocation) ... ok
+test_recover_each_boundary (__main__.Tests.test_recover_each_boundary) ... ok
+test_replay (__main__.Tests.test_replay) ... ok
+test_revocation (__main__.Tests.test_revocation) ... ok
+test_shared_read_and_target_conflict (__main__.Tests.test_shared_read_and_target_conflict) ... ok
+test_stale_target (__main__.Tests.test_stale_target) ... ok
+test_tampered_certificate (__main__.Tests.test_tampered_certificate) ... ok
+test_wrong_proof (__main__.Tests.test_wrong_proof) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.069s
+
+OK

@@ -1,0 +1,490 @@
+{
+  "version": 1,
+  "mode": "full",
+  "entries": [
+    {
+      "scenario": "stable",
+      "seed": 0,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 0,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 0,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "stable",
+      "seed": 0,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 0,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 0,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 0,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 0,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 0,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 0,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 0,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 0,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 0,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 1,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 1,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 1,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 1,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 1,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 1,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 1,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 1,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 1,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "stable",
+      "seed": 1,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "stable",
+      "seed": 1,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 1,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 1,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 1,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 1,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 1,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 2,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 2,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 2,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 2,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 2,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 2,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 2,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 2,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 2,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 2,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 2,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 2,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 2,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "stable",
+      "seed": 2,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "stable",
+      "seed": 2,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 2,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 3,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 3,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 3,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 3,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 3,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 3,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 3,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 3,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 3,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 3,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 3,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 3,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 3,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 3,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "stable",
+      "seed": 3,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "stable",
+      "seed": 3,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 4,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "stable",
+      "seed": 4,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "stable",
+      "seed": 4,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "stable",
+      "seed": 4,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 4,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 4,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 4,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "hot_contention",
+      "seed": 4,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 4,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 4,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 4,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "low_churn",
+      "seed": 4,
+      "mode": "pvcc"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 4,
+      "mode": "scoped_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 4,
+      "mode": "global_full"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 4,
+      "mode": "global_selective"
+    },
+    {
+      "scenario": "high_churn",
+      "seed": 4,
+      "mode": "pvcc"
+    }
+  ],
+  "traceHashes": [
+    "6af0e08a25940790a1312265cd82c87f925ffd470da8d35a9764eb387989685e",
+    "6af0e08a25940790a1312265cd82c87f925ffd470da8d35a9764eb387989685e",
+    "6af0e08a25940790a1312265cd82c87f925ffd470da8d35a9764eb387989685e",
+    "6af0e08a25940790a1312265cd82c87f925ffd470da8d35a9764eb387989685e",
+    "7e21c404b555ab7d64b0f4d134b57863a8ff31dbadb2db585f601fdbd273a7b0",
+    "7e21c404b555ab7d64b0f4d134b57863a8ff31dbadb2db585f601fdbd273a7b0",
+    "7e21c404b555ab7d64b0f4d134b57863a8ff31dbadb2db585f601fdbd273a7b0",
+    "7e21c404b555ab7d64b0f4d134b57863a8ff31dbadb2db585f601fdbd273a7b0",
+    "10cf119174567a0b7c70d26cd96ec6bcf0d68fb0455283c74cec1e4b19ee99fa",
+    "10cf119174567a0b7c70d26cd96ec6bcf0d68fb0455283c74cec1e4b19ee99fa",
+    "10cf119174567a0b7c70d26cd96ec6bcf0d68fb0455283c74cec1e4b19ee99fa",
+    "10cf119174567a0b7c70d26cd96ec6bcf0d68fb0455283c74cec1e4b19ee99fa",
+    "b12c8ebb6d8017113bf0773817bbf5ce7bbeb7f6a4fe58d9d9d224b6e54a285a",
+    "b12c8ebb6d8017113bf0773817bbf5ce7bbeb7f6a4fe58d9d9d224b6e54a285a",
+    "b12c8ebb6d8017113bf0773817bbf5ce7bbeb7f6a4fe58d9d9d224b6e54a285a",
+    "b12c8ebb6d8017113bf0773817bbf5ce7bbeb7f6a4fe58d9d9d224b6e54a285a",
+    "84fda3afd9ebf20d2ea64b4bbdfbf3a65e53b61e02e9528f28c34bbc248975a9",
+    "84fda3afd9ebf20d2ea64b4bbdfbf3a65e53b61e02e9528f28c34bbc248975a9",
+    "84fda3afd9ebf20d2ea64b4bbdfbf3a65e53b61e02e9528f28c34bbc248975a9",
+    "84fda3afd9ebf20d2ea64b4bbdfbf3a65e53b61e02e9528f28c34bbc248975a9",
+    "a2655cbe7c282caf25c38529cc9bef7d8c4e502a892a0060e341faccb9a674f9",
+    "a2655cbe7c282caf25c38529cc9bef7d8c4e502a892a0060e341faccb9a674f9",
+    "a2655cbe7c282caf25c38529cc9bef7d8c4e502a892a0060e341faccb9a674f9",
+    "a2655cbe7c282caf25c38529cc9bef7d8c4e502a892a0060e341faccb9a674f9",
+    "4d230833af9718b6cbaec2482d48c849f083bdc17d3ef81b5245d484083e75ce",
+    "4d230833af9718b6cbaec2482d48c849f083bdc17d3ef81b5245d484083e75ce",
+    "4d230833af9718b6cbaec2482d48c849f083bdc17d3ef81b5245d484083e75ce",
+    "4d230833af9718b6cbaec2482d48c849f083bdc17d3ef81b5245d484083e75ce",
+    "8ac80e945d8430ed757343129f958db1281dc6d42e419420791d2f3497658862",
+    "8ac80e945d8430ed757343129f958db1281dc6d42e419420791d2f3497658862",
+    "8ac80e945d8430ed757343129f958db1281dc6d42e419420791d2f3497658862",
+    "8ac80e945d8430ed757343129f958db1281dc6d42e419420791d2f3497658862",
+    "b3a55852ac365d1b23731adffcbcd4c4baaeebfd62e9fe2a6f12c6131ef9b799",
+    "b3a55852ac365d1b23731adffcbcd4c4baaeebfd62e9fe2a6f12c6131ef9b799",
+    "b3a55852ac365d1b23731adffcbcd4c4baaeebfd62e9fe2a6f12c6131ef9b799",
+    "b3a55852ac365d1b23731adffcbcd4c4baaeebfd62e9fe2a6f12c6131ef9b799",
+    "59f2988c1d554851a1363edb7db54a9a42e31c9d0a51c41e57c3d38cbd7b0d55",
+    "59f2988c1d554851a1363edb7db54a9a42e31c9d0a51c41e57c3d38cbd7b0d55",
+    "59f2988c1d554851a1363edb7db54a9a42e31c9d0a51c41e57c3d38cbd7b0d55",
+    "59f2988c1d554851a1363edb7db54a9a42e31c9d0a51c41e57c3d38cbd7b0d55",
+    "6748764999bee28c7a5394e5f94f81330a7d8f3b8e6c0d08677f2032d77f1466",
+    "6748764999bee28c7a5394e5f94f81330a7d8f3b8e6c0d08677f2032d77f1466",
+    "6748764999bee28c7a5394e5f94f81330a7d8f3b8e6c0d08677f2032d77f1466",
+    "6748764999bee28c7a5394e5f94f81330a7d8f3b8e6c0d08677f2032d77f1466",
+    "bb107c763a8028c35fedd015948a59a1714df631cdfa2cf256a06f5101808c6b",
+    "bb107c763a8028c35fedd015948a59a1714df631cdfa2cf256a06f5101808c6b",
+    "bb107c763a8028c35fedd015948a59a1714df631cdfa2cf256a06f5101808c6b",
+    "bb107c763a8028c35fedd015948a59a1714df631cdfa2cf256a06f5101808c6b",
+    "44ce72c42cc0c7ae9f481fc52f6eaa25334a64eeb2134ad6cc6f57dbc1cc0c37",
+    "44ce72c42cc0c7ae9f481fc52f6eaa25334a64eeb2134ad6cc6f57dbc1cc0c37",
+    "44ce72c42cc0c7ae9f481fc52f6eaa25334a64eeb2134ad6cc6f57dbc1cc0c37",
+    "44ce72c42cc0c7ae9f481fc52f6eaa25334a64eeb2134ad6cc6f57dbc1cc0c37",
+    "5eec8e359263852f92e4bdc2a04169f109f9aa44cb19e230bcea85c7cf2def4e",
+    "5eec8e359263852f92e4bdc2a04169f109f9aa44cb19e230bcea85c7cf2def4e",
+    "5eec8e359263852f92e4bdc2a04169f109f9aa44cb19e230bcea85c7cf2def4e",
+    "5eec8e359263852f92e4bdc2a04169f109f9aa44cb19e230bcea85c7cf2def4e",
+    "062c36a03707b8a7ecd704378180c4f41a19245485f150c0fd3a0d0309cd8701",
+    "062c36a03707b8a7ecd704378180c4f41a19245485f150c0fd3a0d0309cd8701",
+    "062c36a03707b8a7ecd704378180c4f41a19245485f150c0fd3a0d0309cd8701",
+    "062c36a03707b8a7ecd704378180c4f41a19245485f150c0fd3a0d0309cd8701",
+    "c9b0717ad096cfa1833708ba7f2b450e4ba2d71027755a7abc2e904de07bbb91",
+    "c9b0717ad096cfa1833708ba7f2b450e4ba2d71027755a7abc2e904de07bbb91",
+    "c9b0717ad096cfa1833708ba7f2b450e4ba2d71027755a7abc2e904de07bbb91",
+    "c9b0717ad096cfa1833708ba7f2b450e4ba2d71027755a7abc2e904de07bbb91",
+    "f9708938eb8c73471f2297360b167f696edfe11836750e11446e985256af2d7c",
+    "f9708938eb8c73471f2297360b167f696edfe11836750e11446e985256af2d7c",
+    "f9708938eb8c73471f2297360b167f696edfe11836750e11446e985256af2d7c",
+    "f9708938eb8c73471f2297360b167f696edfe11836750e11446e985256af2d7c",
+    "0ab2fb153ea71cce8c994f4d16e0a3608647f0e390e95db5f52a41973cbfdf1b",
+    "0ab2fb153ea71cce8c994f4d16e0a3608647f0e390e95db5f52a41973cbfdf1b",
+    "0ab2fb153ea71cce8c994f4d16e0a3608647f0e390e95db5f52a41973cbfdf1b",
+    "0ab2fb153ea71cce8c994f4d16e0a3608647f0e390e95db5f52a41973cbfdf1b",
+    "52b170f4b52cb3c1e01d45b85ffc5c5ff7366e48354759ef141277e6df99b4b0",
+    "52b170f4b52cb3c1e01d45b85ffc5c5ff7366e48354759ef141277e6df99b4b0",
+    "52b170f4b52cb3c1e01d45b85ffc5c5ff7366e48354759ef141277e6df99b4b0",
+    "52b170f4b52cb3c1e01d45b85ffc5c5ff7366e48354759ef141277e6df99b4b0",
+    "102e008f693e5e69234fb881e1b5f52ed5d54b21ecdca7c36d7ba40f625e861a",
+    "102e008f693e5e69234fb881e1b5f52ed5d54b21ecdca7c36d7ba40f625e861a",
+    "102e008f693e5e69234fb881e1b5f52ed5d54b21ecdca7c36d7ba40f625e861a",
+    "102e008f693e5e69234fb881e1b5f52ed5d54b21ecdca7c36d7ba40f625e861a"
+  ],
+  "workers": 4,
+  "updateWorkers": 1
+}

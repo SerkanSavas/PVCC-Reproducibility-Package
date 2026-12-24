@@ -1,0 +1,165 @@
+=== PVCC CHANNEL SETUP 23 Ara 2026 Çar UTC 08:44:22 ===
+Fabric samples: c691cf94a99372e0225927d7927b1bc367018029
+peer:
+ Version: v2.5.17
+ Commit SHA: 432ca1e
+ Go version: go1.27.5
+ OS/Arch: darwin/arm64
+ Chaincode:
+  Base Docker Label: org.hyperledger.fabric
+  Docker Namespace: hyperledger
+
+[34m2026-12-23 11:44:23.130 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccsmoke
+[34m2026-12-23 11:44:23.201 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccsmoke
+[34m2026-12-23 11:44:23.296 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccsmoke
+/REDACTED_HOME/research/pvcc/pvcc_fabric_starter/runtime/config/configtx.yaml
+[34m2026-12-23 11:44:23.528 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-23 11:44:23.539 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-23 11:44:23.539 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> Orderer.EtcdRaft.Options unset, setting to tick_interval:"500ms" election_tick:10 heartbeat_tick:1 max_inflight_blocks:5 snapshot_interval_size:16777216 
+[34m2026-12-23 11:44:23.539 +03 0004 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /REDACTED_HOME/research/pvcc/pvcc_fabric_starter/runtime/config/configtx.yaml
+[34m2026-12-23 11:44:23.543 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-23 11:44:23.543 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-23 11:44:23.544 +03 0007 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+Status: 201
+{
+	"name": "pvccmembership",
+	"url": "/participation/v1/channels/pvccmembership",
+	"consensusRelation": "consenter",
+	"status": "active",
+	"height": 1
+}
+
+[34m2026-12-23 11:44:23.729 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:23.730 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Expect block, but got status: &{SERVICE_UNAVAILABLE}
+Error: can't read the block: &{SERVICE_UNAVAILABLE}
+[34m2026-12-23 11:44:25.810 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:25.812 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:25.869 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:25.883 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:26.007 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:26.009 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:26.069 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:26.087 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:26.155 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:26.157 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:26.157 +03 0003 INFO[0m [channelCmd] [34;1mfetch[0m -> Retrieving last config block: 0
+[34m2026-12-23 11:44:26.179 +03 0004 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+MEMBERSHIP VERIFIED: pvccmembership -> Org1MSP Org3MSP
+[34m2026-12-23 11:44:26.322 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-23 11:44:26.332 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-23 11:44:26.332 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> Orderer.EtcdRaft.Options unset, setting to tick_interval:"500ms" election_tick:10 heartbeat_tick:1 max_inflight_blocks:5 snapshot_interval_size:16777216 
+[34m2026-12-23 11:44:26.332 +03 0004 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /REDACTED_HOME/research/pvcc/pvcc_fabric_starter/runtime/config/configtx.yaml
+[34m2026-12-23 11:44:26.335 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-23 11:44:26.335 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-23 11:44:26.336 +03 0007 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+Status: 201
+{
+	"name": "pvccconstitution",
+	"url": "/participation/v1/channels/pvccconstitution",
+	"consensusRelation": "consenter",
+	"status": "active",
+	"height": 1
+}
+
+[34m2026-12-23 11:44:26.510 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:26.511 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Expect block, but got status: &{SERVICE_UNAVAILABLE}
+Error: can't read the block: &{SERVICE_UNAVAILABLE}
+[34m2026-12-23 11:44:28.599 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:28.601 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:28.659 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:28.678 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:28.799 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:28.802 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:28.859 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:28.880 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:28.948 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:28.949 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:28.949 +03 0003 INFO[0m [channelCmd] [34;1mfetch[0m -> Retrieving last config block: 0
+[34m2026-12-23 11:44:28.971 +03 0004 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+MEMBERSHIP VERIFIED: pvccconstitution -> Org2MSP Org3MSP
+[34m2026-12-23 11:44:29.069 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-23 11:44:29.078 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-23 11:44:29.078 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> Orderer.EtcdRaft.Options unset, setting to tick_interval:"500ms" election_tick:10 heartbeat_tick:1 max_inflight_blocks:5 snapshot_interval_size:16777216 
+[34m2026-12-23 11:44:29.078 +03 0004 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /REDACTED_HOME/research/pvcc/pvcc_fabric_starter/runtime/config/configtx.yaml
+[34m2026-12-23 11:44:29.083 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-23 11:44:29.083 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-23 11:44:29.083 +03 0007 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+Status: 201
+{
+	"name": "pvccvoting",
+	"url": "/participation/v1/channels/pvccvoting",
+	"consensusRelation": "consenter",
+	"status": "active",
+	"height": 1
+}
+
+[34m2026-12-23 11:44:29.254 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:29.256 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Expect block, but got status: &{SERVICE_UNAVAILABLE}
+Error: can't read the block: &{SERVICE_UNAVAILABLE}
+[34m2026-12-23 11:44:31.345 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.347 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:31.407 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.424 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:31.543 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.546 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:31.602 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.615 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:31.731 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.733 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:31.786 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.800 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-23 11:44:31.865 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-23 11:44:31.866 +03 0002 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+[34m2026-12-23 11:44:31.867 +03 0003 INFO[0m [channelCmd] [34;1mfetch[0m -> Retrieving last config block: 0
+[34m2026-12-23 11:44:31.887 +03 0004 INFO[0m [cli.common] [34;1mreadBlock[0m -> Received block: 0
+MEMBERSHIP VERIFIED: pvccvoting -> Org1MSP Org2MSP Org3MSP
+=== PEER CHANNEL INVENTORY ===
+Org1
+[34m2026-12-23 11:44:31.981 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccsmoke
+pvccmembership
+pvccvoting
+Org2
+[34m2026-12-23 11:44:32.050 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccvoting
+pvccsmoke
+pvccconstitution
+Org3
+[34m2026-12-23 11:44:32.112 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+Channels peers has joined: 
+pvccsmoke
+pvccmembership
+pvccconstitution
+pvccvoting
+Status: 200
+{
+	"systemChannel": null,
+	"channels": [
+		{
+			"name": "pvccsmoke",
+			"url": "/participation/v1/channels/pvccsmoke"
+		},
+		{
+			"name": "pvccmembership",
+			"url": "/participation/v1/channels/pvccmembership"
+		},
+		{
+			"name": "pvccconstitution",
+			"url": "/participation/v1/channels/pvccconstitution"
+		},
+		{
+			"name": "pvccvoting",
+			"url": "/participation/v1/channels/pvccvoting"
+		}
+	]
+}
+
+CHANNEL_SETUP_OK

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rounds": 80,
+  "mode": "full",
+  "proposals": 1280,
+  "committed": 781,
+  "date": "2026-12-23T11:07:23.687Z",
+  "planHash": "b09285ca4b44471548baa1187efbb4252e44a19379410de3792fa7c7ea001738"
+}

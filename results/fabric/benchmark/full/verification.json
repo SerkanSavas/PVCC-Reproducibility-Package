@@ -1,0 +1,12 @@
+{
+  "rounds": 80,
+  "offered": 1280,
+  "approved": 1042,
+  "commits": 781,
+  "updates": 800,
+  "valid_tx": 10696,
+  "invalid_tx": 1812,
+  "mvcc_invalid": 1812,
+  "independent_round_audit": "PASS",
+  "paired_trace_audit": "PASS"
+}

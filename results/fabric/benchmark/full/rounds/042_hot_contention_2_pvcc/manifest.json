@@ -1,0 +1,484 @@
+{
+  "scenario": "hot_contention",
+  "seed": 2,
+  "mode": "pvcc",
+  "ns": "bmxzzpfgd8f4643f1",
+  "traceHash": "6748764999bee28c7a5394e5f94f81330a7d8f3b8e6c0d08677f2032d77f1466",
+  "specHash": "715ceb607234062e141369601cf5548c2919bec03d0cf989802ba4e7348bdbbb",
+  "trace": {
+    "scenario": "hot_contention",
+    "seed": 2,
+    "cfg": {
+      "requests": 16,
+      "intervalMs": 750,
+      "updates": 16,
+      "guards": 2,
+      "hotspotPct": 65,
+      "togglePct": 40
+    },
+    "policies": {
+      "C": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11"
+      ],
+      "M": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11"
+      ]
+    },
+    "targets": {
+      "C": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ],
+      "M": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5"
+      ]
+    },
+    "rules": {
+      "C:t0": {
+        "C": [
+          "p10",
+          "p11"
+        ],
+        "M": [
+          "p11",
+          "p9"
+        ]
+      },
+      "C:t1": {
+        "C": [
+          "p7",
+          "p8"
+        ],
+        "M": [
+          "p7",
+          "p9"
+        ]
+      },
+      "C:t2": {
+        "C": [
+          "p11",
+          "p2"
+        ],
+        "M": [
+          "p10",
+          "p8"
+        ]
+      },
+      "C:t3": {
+        "C": [
+          "p4",
+          "p9"
+        ],
+        "M": [
+          "p2",
+          "p8"
+        ]
+      },
+      "C:t4": {
+        "C": [
+          "p5",
+          "p9"
+        ],
+        "M": [
+          "p11",
+          "p2"
+        ]
+      },
+      "C:t5": {
+        "C": [
+          "p11",
+          "p9"
+        ],
+        "M": [
+          "p4",
+          "p5"
+        ]
+      },
+      "M:t0": {
+        "C": [
+          "p6",
+          "p7"
+        ],
+        "M": [
+          "p11",
+          "p4"
+        ]
+      },
+      "M:t1": {
+        "C": [
+          "p0",
+          "p1"
+        ],
+        "M": [
+          "p2",
+          "p5"
+        ]
+      },
+      "M:t2": {
+        "C": [
+          "p1",
+          "p6"
+        ],
+        "M": [
+          "p5",
+          "p8"
+        ]
+      },
+      "M:t3": {
+        "C": [
+          "p5",
+          "p8"
+        ],
+        "M": [
+          "p0",
+          "p2"
+        ]
+      },
+      "M:t4": {
+        "C": [
+          "p8",
+          "p9"
+        ],
+        "M": [
+          "p10",
+          "p4"
+        ]
+      },
+      "M:t5": {
+        "C": [
+          "p10",
+          "p8"
+        ],
+        "M": [
+          "p11",
+          "p3"
+        ]
+      }
+    },
+    "requests": [
+      {
+        "id": "q0",
+        "arrivalMs": 0,
+        "readyDelayMs": 1387,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 1,
+        "duplicate": false
+      },
+      {
+        "id": "q1",
+        "arrivalMs": 750,
+        "readyDelayMs": 1559,
+        "target": {
+          "channel": "C",
+          "key": "t2"
+        },
+        "newValue": 2,
+        "duplicate": true
+      },
+      {
+        "id": "q2",
+        "arrivalMs": 1500,
+        "readyDelayMs": 1546,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 3,
+        "duplicate": false
+      },
+      {
+        "id": "q3",
+        "arrivalMs": 2250,
+        "readyDelayMs": 1730,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 4,
+        "duplicate": false
+      },
+      {
+        "id": "q4",
+        "arrivalMs": 3000,
+        "readyDelayMs": 2230,
+        "target": {
+          "channel": "C",
+          "key": "t5"
+        },
+        "newValue": 5,
+        "duplicate": true
+      },
+      {
+        "id": "q5",
+        "arrivalMs": 3750,
+        "readyDelayMs": 1289,
+        "target": {
+          "channel": "M",
+          "key": "t3"
+        },
+        "newValue": 6,
+        "duplicate": false
+      },
+      {
+        "id": "q6",
+        "arrivalMs": 4500,
+        "readyDelayMs": 2391,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 7,
+        "duplicate": true
+      },
+      {
+        "id": "q7",
+        "arrivalMs": 5250,
+        "readyDelayMs": 1644,
+        "target": {
+          "channel": "M",
+          "key": "t5"
+        },
+        "newValue": 8,
+        "duplicate": false
+      },
+      {
+        "id": "q8",
+        "arrivalMs": 6000,
+        "readyDelayMs": 2078,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 9,
+        "duplicate": false
+      },
+      {
+        "id": "q9",
+        "arrivalMs": 6750,
+        "readyDelayMs": 2124,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 10,
+        "duplicate": false
+      },
+      {
+        "id": "q10",
+        "arrivalMs": 7500,
+        "readyDelayMs": 2278,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 11,
+        "duplicate": true
+      },
+      {
+        "id": "q11",
+        "arrivalMs": 8250,
+        "readyDelayMs": 1564,
+        "target": {
+          "channel": "C",
+          "key": "t5"
+        },
+        "newValue": 12,
+        "duplicate": false
+      },
+      {
+        "id": "q12",
+        "arrivalMs": 9000,
+        "readyDelayMs": 2977,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 13,
+        "duplicate": false
+      },
+      {
+        "id": "q13",
+        "arrivalMs": 9750,
+        "readyDelayMs": 2612,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 14,
+        "duplicate": false
+      },
+      {
+        "id": "q14",
+        "arrivalMs": 10500,
+        "readyDelayMs": 2461,
+        "target": {
+          "channel": "C",
+          "key": "t0"
+        },
+        "newValue": 15,
+        "duplicate": false
+      },
+      {
+        "id": "q15",
+        "arrivalMs": 11250,
+        "readyDelayMs": 2663,
+        "target": {
+          "channel": "C",
+          "key": "t3"
+        },
+        "newValue": 16,
+        "duplicate": false
+      }
+    ],
+    "updates": [
+      {
+        "id": "u0",
+        "arrivalMs": 601,
+        "channel": "C",
+        "key": "p2",
+        "toggle": false
+      },
+      {
+        "id": "u1",
+        "arrivalMs": 1258,
+        "channel": "C",
+        "key": "p2",
+        "toggle": true
+      },
+      {
+        "id": "u2",
+        "arrivalMs": 2004,
+        "channel": "M",
+        "key": "p2",
+        "toggle": false
+      },
+      {
+        "id": "u3",
+        "arrivalMs": 2709,
+        "channel": "C",
+        "key": "p0",
+        "toggle": true
+      },
+      {
+        "id": "u4",
+        "arrivalMs": 3576,
+        "channel": "M",
+        "key": "p9",
+        "toggle": false
+      },
+      {
+        "id": "u5",
+        "arrivalMs": 4346,
+        "channel": "M",
+        "key": "p8",
+        "toggle": false
+      },
+      {
+        "id": "u6",
+        "arrivalMs": 4981,
+        "channel": "M",
+        "key": "p0",
+        "toggle": false
+      },
+      {
+        "id": "u7",
+        "arrivalMs": 5732,
+        "channel": "C",
+        "key": "p10",
+        "toggle": true
+      },
+      {
+        "id": "u8",
+        "arrivalMs": 6434,
+        "channel": "M",
+        "key": "p8",
+        "toggle": true
+      },
+      {
+        "id": "u9",
+        "arrivalMs": 7250,
+        "channel": "M",
+        "key": "p0",
+        "toggle": true
+      },
+      {
+        "id": "u10",
+        "arrivalMs": 7935,
+        "channel": "M",
+        "key": "p8",
+        "toggle": false
+      },
+      {
+        "id": "u11",
+        "arrivalMs": 8658,
+        "channel": "M",
+        "key": "p1",
+        "toggle": false
+      },
+      {
+        "id": "u12",
+        "arrivalMs": 9410,
+        "channel": "M",
+        "key": "p2",
+        "toggle": false
+      },
+      {
+        "id": "u13",
+        "arrivalMs": 10276,
+        "channel": "C",
+        "key": "p1",
+        "toggle": false
+      },
+      {
+        "id": "u14",
+        "arrivalMs": 11061,
+        "channel": "M",
+        "key": "p7",
+        "toggle": true
+      },
+      {
+        "id": "u15",
+        "arrivalMs": 11844,
+        "channel": "C",
+        "key": "p8",
+        "toggle": true
+      }
+    ]
+  },
+  "proposalWorkers": 4,
+  "updateWorkers": 1
+}

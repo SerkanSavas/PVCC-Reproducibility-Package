@@ -1,0 +1,14 @@
+CONTAINER ID   NAME                                                                                                      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+5290e6e3719b   dev-peer0.org2.example.com-pvcc_1.0-9f35f4430b342b5040b5b4218b886f136dd63444c540201eda6a757d87ff1aa0      0.00%     53.41MiB / 2GiB       2.61%     1.33MB / 473kB    0B / 4.1kB    24
+a5b578e8fd3f   dev-peer0.org3.example.com-pvcc_1.0-9f35f4430b342b5040b5b4218b886f136dd63444c540201eda6a757d87ff1aa0      0.00%     51.09MiB / 2GiB       2.49%     1.4MB / 532kB     0B / 4.1kB    24
+4481845a7311   dev-peer0.org1.example.com-pvcc_1.0-9f35f4430b342b5040b5b4218b886f136dd63444c540201eda6a757d87ff1aa0      0.00%     50.46MiB / 2GiB       2.46%     954kB / 303kB     0B / 4.1kB    24
+857fa916cc0b   peer0.org3.example.com                                                                                    2.40%     137.4MiB / 7.748GiB   1.73%     6.6MB / 5.76MB    0B / 6.39MB   15
+8936a81d9d5f   ca_org3                                                                                                   0.00%     15.83MiB / 7.748GiB   0.20%     28.7kB / 44.5kB   0B / 0B       13
+97f4ac4f8884   dev-peer0.org1.example.com-basic_1.0.1-2adf1a69a2246e4abb5901d2fb1db8ef5fcea224ccad5ec0f0ae793b62b7ff64   0.00%     51.52MiB / 2GiB       2.52%     346kB / 41.6kB    0B / 4.1kB    24
+083bdf52cc70   dev-peer0.org2.example.com-basic_1.0.1-2adf1a69a2246e4abb5901d2fb1db8ef5fcea224ccad5ec0f0ae793b62b7ff64   0.00%     49.82MiB / 2GiB       2.43%     347kB / 41.5kB    0B / 4.1kB    24
+a10951acf42d   orderer.example.com                                                                                       0.53%     42.46MiB / 7.748GiB   0.54%     1.78MB / 4.61MB   0B / 5.57MB   15
+e5eae4083d9f   peer0.org1.example.com                                                                                    2.88%     108.1MiB / 7.748GiB   1.36%     5.24MB / 4.63MB   0B / 3.84MB   15
+3d54b56a5527   peer0.org2.example.com                                                                                    2.85%     89.88MiB / 7.748GiB   1.13%     6.37MB / 5.73MB   0B / 5.1MB    15
+375cd2c47baf   ca_orderer                                                                                                0.00%     13.55MiB / 7.748GiB   0.17%     24kB / 33.9kB     0B / 0B       12
+cdf8c4f4cca8   ca_org1                                                                                                   0.00%     15.06MiB / 7.748GiB   0.19%     30.7kB / 44.5kB   0B / 0B       12
+04296965b46a   ca_org2                                                                                                   0.00%     13.06MiB / 7.748GiB   0.16%     31kB / 44.3kB     0B / 0B       12

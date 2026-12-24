@@ -1,0 +1,9 @@
+SCOPE PASS global_full checks 24 unrelated update BUSY
+ROUND PASS global_full 4/4 checks 24
+SCOPE PASS global_selective checks 2 unrelated update BUSY
+ROUND PASS global_selective 4/4 checks 2
+SCOPE PASS scoped_full checks 24 unrelated update UPDATED
+ROUND PASS scoped_full 4/4 checks 24
+SCOPE PASS pvcc checks 2 unrelated update UPDATED
+ROUND PASS pvcc 4/4 checks 2
+MOCK_BENCHMARK_TESTS_OK (not physical measurements)

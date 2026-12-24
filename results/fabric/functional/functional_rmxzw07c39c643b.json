@@ -1,0 +1,64 @@
+{
+  "runId": "rmxzw07c39c643b",
+  "kind": "REAL_FABRIC_FUNCTIONAL",
+  "started": "2026-12-23T08:45:00.580Z",
+  "tests": [
+    {
+      "name": "stable_commit_and_idempotent_replay",
+      "status": "PASS",
+      "wallMs": 18408
+    },
+    {
+      "name": "revocation_after_approval_aborts",
+      "status": "PASS",
+      "wallMs": 14754
+    },
+    {
+      "name": "benign_version_drift_revalidated",
+      "status": "PASS",
+      "wallMs": 14704
+    },
+    {
+      "name": "incomplete_seal_and_early_release_rejected",
+      "status": "PASS",
+      "wallMs": 14775
+    },
+    {
+      "name": "partial_reservation_abort_and_late_delivery_fenced",
+      "status": "PASS",
+      "wallMs": 10521
+    },
+    {
+      "name": "forged_approval_and_outcome_receipts_rejected",
+      "status": "PASS",
+      "wallMs": 13669
+    },
+    {
+      "name": "shared_reads_block_update_until_both_closed",
+      "status": "PASS",
+      "wallMs": 28321
+    },
+    {
+      "name": "same_target_conflicting_snapshot_rejected",
+      "status": "PASS",
+      "wallMs": 23083
+    },
+    {
+      "name": "cross_write_conflict_between_policy_targets",
+      "status": "PASS",
+      "wallMs": 18821
+    },
+    {
+      "name": "recover_after_partial_reserve_with_new_client",
+      "status": "PASS",
+      "wallMs": 14729
+    },
+    {
+      "name": "recover_after_target_commit_before_release",
+      "status": "PASS",
+      "wallMs": 13687
+    }
+  ],
+  "finished": "2026-12-23T08:48:09.380Z",
+  "status": "PASS"
+}

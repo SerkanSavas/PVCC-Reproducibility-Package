@@ -1,0 +1,4 @@
+b6cd3c359d6b9f5ee8af6699fb8e0e87606cbbff644954fbe79fd8f4b68da6f7  /tmp/pvcc-tools/tla2tools.jar
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Running breadth-first search Model-Checking with fp 41 and seed -2142292607922854585 with 2 workers on 9 cores with 2215MB heap and 64MB offheap memory [pid: 97] (Linux 6.18.64 amd64, Debian 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file /REDACTED_WORKSPACE/pvcc_research/formal/PVCC.tla

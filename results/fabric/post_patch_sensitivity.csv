@@ -1,0 +1,13 @@
+scenario,comparator,n_pairs,pvcc_minus_comparator
+stable,global_full,3,0.19493213581324753
+stable,global_selective,3,0.20868000343200216
+stable,scoped_full,3,0.06305049135687042
+low_churn,global_full,3,0.1307101248071466
+low_churn,global_selective,3,0.11948394925731552
+low_churn,scoped_full,3,0.027350470101450492
+high_churn,global_full,3,0.17832097952929016
+high_churn,global_selective,3,0.16070444459788158
+high_churn,scoped_full,3,0.043686610832146304
+hot_contention,global_full,3,0.0722057459553359
+hot_contention,global_selective,3,0.052849662139436156
+hot_contention,scoped_full,3,0.026158802852006974

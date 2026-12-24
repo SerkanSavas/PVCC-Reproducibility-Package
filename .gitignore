@@ -1,0 +1,22 @@
+# Local development and generated sensitive runtime state
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+runtime/
+private-attestors/
+**/keystore/
+**/signcerts/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*_sk
+*.sqlite
+*.sqlite3
+*.db
+*.jar

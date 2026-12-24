@@ -1,0 +1,86 @@
+{
+  "scenarios": {
+    "no_churn": {
+      "n": 24,
+      "m": 48,
+      "arr": 0.35,
+      "change": 0.0,
+      "d": 2,
+      "toggle": 0,
+      "hot": 0.05,
+      "crash": 0
+    },
+    "low_churn": {
+      "n": 24,
+      "m": 48,
+      "arr": 0.65,
+      "change": 0.12,
+      "d": 2,
+      "toggle": 0.25,
+      "hot": 0.1,
+      "crash": 0.015
+    },
+    "high_churn": {
+      "n": 24,
+      "m": 48,
+      "arr": 0.65,
+      "change": 0.7,
+      "d": 2,
+      "toggle": 0.45,
+      "hot": 0.1,
+      "crash": 0.015
+    },
+    "contention_faults": {
+      "n": 24,
+      "m": 12,
+      "arr": 0.9,
+      "change": 0.6,
+      "d": 4,
+      "toggle": 0.4,
+      "hot": 0.65,
+      "crash": 0.055
+    }
+  },
+  "horizon": 350,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "python": "3.12.16",
+  "modes": [
+    "event_only",
+    "global_epoch",
+    "global_revalidate",
+    "global_selective",
+    "scoped_full",
+    "pvcc"
+  ]
+}

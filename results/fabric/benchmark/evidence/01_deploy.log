@@ -1,0 +1,87 @@
+=== PVCC CHAINCODE DEPLOY 23 Ara 2026 Çar UTC 09:05:22 ===
+Package ID: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+[34m2026-12-23 12:05:28.062 +03 0001 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Installed remotely: response:<status:200 payload:"\nNpvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e\022\rpvccbench_1.0" > 
+[34m2026-12-23 12:05:28.063 +03 0002 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Chaincode code package identifier: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+[34m2026-12-23 12:05:32.452 +03 0001 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Installed remotely: response:<status:200 payload:"\nNpvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e\022\rpvccbench_1.0" > 
+[34m2026-12-23 12:05:32.453 +03 0002 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Chaincode code package identifier: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+[34m2026-12-23 12:05:36.819 +03 0001 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Installed remotely: response:<status:200 payload:"\nNpvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e\022\rpvccbench_1.0" > 
+[34m2026-12-23 12:05:36.819 +03 0002 INFO[0m [cli.lifecycle.chaincode] [34;1msubmitInstallProposal[0m -> Chaincode code package identifier: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+[34m2026-12-23 12:05:38.022 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [4ae1106ca1bc9cfb66ac393e1802c272b4628f574343446e7497de542b85fe4b] committed with status (VALID) at localhost:7051
+[34m2026-12-23 12:05:39.117 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [c8eeb1be9ad4ed8ddd282d653c4f022ac531156fba2e807d568bd53251bd85fe] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:40.329 +03 0002 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [22cf3512a69ee45b312b6e01ff104d8422dfa11d9b896af4763fa3843124658b] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:40.329 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [22cf3512a69ee45b312b6e01ff104d8422dfa11d9b896af4763fa3843124658b] committed with status (VALID) at localhost:7051
+{
+	"sequence": 1,
+	"version": "1.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "CiwSDBIKCAISAggAEgIIARoNEgsKB09yZzFNU1AQAxoNEgsKB09yZzNNU1AQAw==",
+	"collections": {},
+	"approvals": {
+		"Org1MSP": true,
+		"Org3MSP": true
+	}
+}
+CHAINCODE VERIFIED: pvccmembership policy=AND('Org1MSP.peer','Org3MSP.peer')
+[34m2026-12-23 12:05:41.590 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [c38bf653dfb05d21849f4c4db2940fa57932ec7169e1a1abe26b11a8a992aaf8] committed with status (VALID) at localhost:9051
+[34m2026-12-23 12:05:42.701 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [e0b3ab9ecc31fd14365d0d6a13bea1276f186a9ab474e36873ee21459c263b7f] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:43.903 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [4e55df5586358e1c6a03b8ba6215070ec0ad44beefb117bb8afed9afd6144ed2] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:43.903 +03 0002 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [4e55df5586358e1c6a03b8ba6215070ec0ad44beefb117bb8afed9afd6144ed2] committed with status (VALID) at localhost:9051
+{
+	"sequence": 1,
+	"version": "1.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "CiwSDBIKCAISAggAEgIIARoNEgsKB09yZzJNU1AQAxoNEgsKB09yZzNNU1AQAw==",
+	"collections": {},
+	"approvals": {
+		"Org2MSP": true,
+		"Org3MSP": true
+	}
+}
+CHAINCODE VERIFIED: pvccconstitution policy=AND('Org2MSP.peer','Org3MSP.peer')
+[34m2026-12-23 12:05:45.144 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [68fd33082d8c6026d3bf07c57ce123bede431e5340295e373546e01d09b4c0c2] committed with status (VALID) at localhost:7051
+[34m2026-12-23 12:05:46.255 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [8fdc45f2e8271e77c72449123203a9b8c064baf092b5eff02e57f27e32516152] committed with status (VALID) at localhost:9051
+[34m2026-12-23 12:05:47.365 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [4ebd4af57abd0593560cc92bc74b0db66779d321b1c357c96cd1cee4d64ef309] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:48.567 +03 0001 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [525976ef2132ca508064322b7c30e894fae0841c51cc5dece06972a5147c3485] committed with status (VALID) at localhost:9051
+[34m2026-12-23 12:05:48.568 +03 0002 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [525976ef2132ca508064322b7c30e894fae0841c51cc5dece06972a5147c3485] committed with status (VALID) at localhost:11051
+[34m2026-12-23 12:05:48.570 +03 0003 INFO[0m [chaincodeCmd] [34;1mClientWait[0m -> txid [525976ef2132ca508064322b7c30e894fae0841c51cc5dece06972a5147c3485] committed with status (VALID) at localhost:7051
+{
+	"sequence": 1,
+	"version": "1.0",
+	"endorsement_plugin": "escc",
+	"validation_plugin": "vscc",
+	"validation_parameter": "Cj8SEBIOCAMSAggAEgIIARICCAIaDRILCgdPcmcxTVNQEAMaDRILCgdPcmcyTVNQEAMaDRILCgdPcmczTVNQEAM=",
+	"collections": {},
+	"approvals": {
+		"Org1MSP": true,
+		"Org2MSP": true,
+		"Org3MSP": true
+	}
+}
+CHAINCODE VERIFIED: pvccvoting policy=AND('Org1MSP.peer','Org2MSP.peer','Org3MSP.peer')
+CHAINCODE_DEPLOY_OK
+=== PVCC CHAINCODE DEPLOY 23 Ara 2026 Çar UTC 10:02:14 ===
+Package ID: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+Org1 already installed
+Org2 already installed
+Org3 already installed
+pvccmembership already committed; package verified
+CHAINCODE VERIFIED: pvccmembership policy=AND('Org1MSP.peer','Org3MSP.peer')
+pvccconstitution already committed; package verified
+CHAINCODE VERIFIED: pvccconstitution policy=AND('Org2MSP.peer','Org3MSP.peer')
+pvccvoting already committed; package verified
+CHAINCODE VERIFIED: pvccvoting policy=AND('Org1MSP.peer','Org2MSP.peer','Org3MSP.peer')
+CHAINCODE_DEPLOY_OK
+=== PVCC CHAINCODE DEPLOY 23 Ara 2026 Çar UTC 10:04:53 ===
+Package ID: pvccbench_1.0:2344b4e79e026eb77b909756ae9b9df1b68a157efdbe6f27a3daebef7aa3ea0e
+Org1 already installed
+Org2 already installed
+Org3 already installed
+pvccmembership already committed; package verified
+CHAINCODE VERIFIED: pvccmembership policy=AND('Org1MSP.peer','Org3MSP.peer')
+pvccconstitution already committed; package verified
+CHAINCODE VERIFIED: pvccconstitution policy=AND('Org2MSP.peer','Org3MSP.peer')
+pvccvoting already committed; package verified
+CHAINCODE VERIFIED: pvccvoting policy=AND('Org1MSP.peer','Org2MSP.peer','Org3MSP.peer')
+CHAINCODE_DEPLOY_OK

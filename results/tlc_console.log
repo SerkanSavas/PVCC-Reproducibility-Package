@@ -1,0 +1,16 @@
+cross_write_early_release exit=12
+cross_write_event_only exit=12
+cross_write_no_dedup exit=12
+cross_write_pvcc exit=0
+disjoint_early_release exit=12
+disjoint_event_only exit=12
+disjoint_no_dedup exit=12
+disjoint_pvcc exit=0
+same_target_early_release exit=12
+same_target_event_only exit=12
+same_target_no_dedup exit=12
+same_target_pvcc exit=0
+shared_read_early_release exit=12
+shared_read_event_only exit=12
+shared_read_no_dedup exit=12
+shared_read_pvcc exit=0

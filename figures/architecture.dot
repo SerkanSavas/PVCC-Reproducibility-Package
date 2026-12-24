@@ -1,0 +1,19 @@
+digraph A {
+ graph [bgcolor="white",rankdir=TB,pad=.2,nodesep=.34,ranksep=.5,fontname="Arial",label="Logical architecture; testbed topology shown",labelloc=b,fontsize=12];
+ node [shape=box,style="rounded,filled",fillcolor="#EDF3F7",color="#314D62",fontname="Arial",fontsize=12,margin=".18,.10"];
+ edge [color="#34576D",fontname="Arial",fontsize=10,arrowsize=.7];
+ client [label="Association client / application gateway\nRegistration • proposals • ballots",fillcolor="#F3F4F6"];
+ V [label="Voting channel (V)\nVotingOrg + MembershipOrg + ConstitutionOrg\nApproved decisions, manifest, attempt log",fillcolor="#DCEAF2"];
+ M [label="Membership channel (M)\nMembershipOrg + VotingOrg\nVersioned member guards, reservations, outcomes"];
+ C [label="Constitution channel (C)\nConstitutionOrg + VotingOrg\nVersioned rules/sections, reservations, outcomes"];
+ G [label="Recovery worker and committed-receipt attestation\nLaboratory: three keys in one trusted client",fillcolor="#FFF3D9"];
+ order [label="Shared ordering service: 1 Raft orderer\nOne peer per organization (testbed)",shape=box,fillcolor="#F3F4F6"];
+ {rank=same; M; C}
+ client -> V [label="vote / approval"];
+ V -> G [label="committed approval"];
+ G -> M [label="reserve / apply / release"];
+ G -> C [label="reserve / apply / release"];
+ M -> G [label="commit receipts"]; C -> G [label="commit receipts"];
+ G -> V [label="record progress"];
+ order -> M [style=dashed,arrowhead=none]; order -> C [style=dashed,arrowhead=none]; order -> V [style=dashed,arrowhead=none];
+}

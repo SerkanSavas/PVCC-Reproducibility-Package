@@ -1,0 +1,72 @@
+{
+  "replays": 280,
+  "effect_guard_checks": 781,
+  "inventory_assets": 2880,
+  "COMMIT": 781,
+  "TARGET_REJECT": 161,
+  "rounds": 80,
+  "updates": 800,
+  "offered": 1280,
+  "SNAPSHOT_DENIED": 238,
+  "LIVE_REJECT": 100,
+  "valid_tx": 10696,
+  "invalid_mvcc_tx": 1812,
+  "preorder_errors_completed_rounds": 6,
+  "excluded_partial_namespaces": [
+    {
+      "namespace": "configure",
+      "op": "submit",
+      "valid": "True",
+      "records": 9
+    },
+    {
+      "namespace": "bmxzxo6trb410e2ee",
+      "op": "submit",
+      "valid": "True",
+      "records": 33
+    },
+    {
+      "namespace": "bmxzxo6trb410e2ee",
+      "op": "evaluate",
+      "valid": "None",
+      "records": 97
+    },
+    {
+      "namespace": "bmxzxo6trb410e2ee",
+      "op": "submit",
+      "valid": "False",
+      "records": 2
+    },
+    {
+      "namespace": "bmxzxo6trb410e2ee",
+      "op": "submit",
+      "valid": "None",
+      "records": 1
+    },
+    {
+      "namespace": "bmxzyrq9sc148a6fe",
+      "op": "submit",
+      "valid": "True",
+      "records": 33
+    },
+    {
+      "namespace": "bmxzyrq9sc148a6fe",
+      "op": "evaluate",
+      "valid": "None",
+      "records": 97
+    },
+    {
+      "namespace": "bmxzyrq9sc148a6fe",
+      "op": "submit",
+      "valid": "False",
+      "records": 2
+    },
+    {
+      "namespace": "bmxzyrq9sc148a6fe",
+      "op": "submit",
+      "valid": "None",
+      "records": 1
+    }
+  ],
+  "audit": "PASS"
+}
