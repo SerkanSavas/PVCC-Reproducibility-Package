@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this research artifact, please cite the version you used."
 title: "PVCC Reproducibility Package: Policy-Version-Aware Cross-Channel Coordination for Blockchain-Based Association Management"
 type: software
-version: 1.0.0
+version: 1.0.1
 authors:
   - family-names: Ahmed
     given-names: "Mustafa Bukhari M."
@@ -10,9 +10,7 @@ authors:
   - family-names: Savaş
     given-names: Serkan
     affiliation: "Kırıkkale University, Türkiye"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 keywords:
   - blockchain
   - Hyperledger Fabric
