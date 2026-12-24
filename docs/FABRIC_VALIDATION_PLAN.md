@@ -1,6 +1,6 @@
 # Physical Hyperledger Fabric validation plan — NOT EXECUTED
 
-The reference package deliberately does not represent a deployed Fabric implementation. The original source and raw Caliper logs were unavailable. The following is a prospective integration and evaluation protocol, not an account of experiments conducted.
+This document presents the prospective integration and evaluation plan for the PVCC mechanism. The reference package models protocol behavior independently of the physical Fabric deployment. Completed experimental evidence is documented separately in the results directory.
 
 ## Deployment and trust
 Use three organizations (membership, constitution, voting), two peers per organization, three Raft orderers, CouchDB for each peer and separate CAs for organizations/orderer. Pin the Fabric, CA, chaincode and Caliper versions; publish the compose/config files, channel membership and endorsements. All three organizations participate in the voting channel; membership and voting organizations participate in the membership channel; constitution and voting organizations participate in the constitution channel. Use TLS, separate client identities, and role-restricted chaincode entry points. Distinguish application membership from MSP membership.

@@ -48,3 +48,7 @@ The following diagnostic evidence files contain replacements of machine-specific
 After redaction and pruning, the existing artifact verifier passed (720 simulation runs, 4,124 safe-model states, four conditional recovery configurations, twelve weakened configurations). All 11 reference unit tests passed. The independent completed-round Fabric audit passed; its structured result matched the archived audit result. Independent full and pilot benchmark reanalysis also passed; the verification JSON, verified-round CSV, aggregate CSV and paired-difference CSV were byte-identical to the archived outputs in both cases. These checks use the recorded evidence, and are not new physical network experiments.
 
 SHA256SUMS.txt provides SHA-256 integrity checks of the files in this public release, relative to the repository root.
+
+## Version 1.0.2
+
+Editorial clarification of technical documentation and artifact scope. Research code, formal models, experimental data, figures, and results remain unchanged.

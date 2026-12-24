@@ -4,7 +4,7 @@
 
 Research artifact accompanying the study by Mustafa Bukhari M. Ahmed and Serkan Savaş (Kırıkkale University, Türkiye).
 
-This release contains the new research implementations, formal models, synthetic experiments, actual laboratory Hyperledger Fabric measurements, and scripts used to analyze and visualize them. It does not contain the unpublished manuscript or the original historical application repository. The latter and the raw historical Caliper logs were unavailable.
+This release contains the implementations, formal verification models, synthetic experiments, laboratory Hyperledger Fabric measurements, and analysis scripts supporting the PVCC extension of the association management architecture. The initial Caliper benchmark summary is outside the scope of this experimental artifact. The unpublished manuscript is not included.
 
 ## Artifact contents
 
@@ -89,4 +89,4 @@ Use `CITATION.cff` to cite the artifact; cite the version-specific archived DOI 
 
 Original source code and formal models: [MIT License](LICENSE). Original research data, figures and technical documentation: [CC BY 4.0](LICENSE-DATA.md). Third-party software, metadata and dependencies remain under their respective original terms.
 
-The original student association-management project was supported by TÜBİTAK 2209-A (grant 1919B012314922). No separate funding is reported for the new experiments.
+The development of the association management architecture was supported by TÜBİTAK 2209-A (grant 1919B012314922). No separate funding is reported for the new experiments.

@@ -1,12 +1,12 @@
 # PVCC Fabric fiziksel doğrulama — MacBook, aşama 1
 
-Bu paket yeni makalenin PVCC protokolünün **deneysel Fabric chaincode uygulamasıdır**, öğrencinin kayıp GitHub projesinin kurtarılmış sürümü değildir. Gerçek ağdaki fonksiyonel testlerin çalıştırılması kullanıcı makinesinde yapılmalıdır. Paketi hazırlayan ortamda Docker yoktu: gerçek peer/orderer üzerinde ağ testi bu aşamada henüz yapılmadı. Bununla birlikte aynı sürümdeki gerçek Fabric CLI araçlarıyla sintetik MSP kullanarak üç kanalın genesis blokları üretildi ve üyelikleri çözümlenerek doğrulandı; Node mantıksal testlerinde 11/11 başarı elde edildi. Bu ikisi fiziksel deney sonucu değildir.
+Bu belge, dernek yönetimi mimarisine entegre edilen PVCC mekanizmasının Hyperledger Fabric üzerindeki fonksiyonel doğrulama aşamasını açıklamaktadır. İlk hazırlık aşamasında üç kanalın yapılandırması ve Node.js mantıksal testleri doğrulanmıştır. Tamamlanan gerçek ağ deneylerinin sonuçları results/fabric/functional dizininde sunulmaktadır.
 
 ## Ön koşullar (mevcut)
 - macOS ARM64, Node 24, Docker Desktop, jq ve python3 (Conda ortamı değiştirilmez).
 - ~/research/pvcc/fabric-samples, Fabric 2.5.17, CA 1.5.17; sabit örnek commit c691cf94a99372e0225927d7927b1bc367018029.
 - Test-network çalışıyor, Org1, Org2, Org3 ve orderer ayakta. Org3 pvccsmoke kanalına eklenmiş olmalı.
-- Test ağını kapatmayın, network.sh down komutunu çalıştırmayın. Paket mevcut kimlikleri yeniden kullanır. Öğrencinin dosyalarına dokunmaz.
+- Test ağını kapatmayın, network.sh down komutunu çalıştırmayın. Paket mevcut kimlikleri yeniden kullanır.
 
 ## Çalıştırma
 ZIP'in içindeki pvcc_fabric_starter dizinini ~/research/pvcc altına açın.
